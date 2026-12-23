@@ -1,0 +1,11 @@
+{
+  "id": "T05",
+  "name": "真实 15 秒轮询，新增提示保留位置，点赞改变热榜",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:13.829Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 15820
+}

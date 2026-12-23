@@ -1,0 +1,11 @@
+{
+  "id": "T09",
+  "name": "模拟私信、图片预览、取消与重发，不向其他账号发送",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:37.942Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 1500
+}

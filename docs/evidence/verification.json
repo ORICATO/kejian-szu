@@ -1,0 +1,58 @@
+{
+  "build": "db6b5732286e5d1d53c750c8f350126e593e40abefa6b16404033ae8e5beb42d",
+  "started": "2026-12-17T09:35:16.501Z",
+  "node": "v24.18.0",
+  "platform": "win32",
+  "steps": [
+    {
+      "label": "format",
+      "exitCode": 0,
+      "passed": true,
+      "durationMs": 894
+    },
+    {
+      "label": "api",
+      "exitCode": 0,
+      "passed": true,
+      "durationMs": 18903
+    },
+    {
+      "label": "ui-chrome",
+      "exitCode": 0,
+      "passed": true,
+      "durationMs": 42211
+    },
+    {
+      "label": "ui-msedge",
+      "exitCode": 0,
+      "passed": true,
+      "durationMs": 41040
+    },
+    {
+      "label": "ui-firefox",
+      "exitCode": 0,
+      "passed": true,
+      "durationMs": 56706
+    },
+    {
+      "label": "matrix",
+      "exitCode": 0,
+      "passed": true,
+      "durationMs": 43933
+    },
+    {
+      "label": "shared",
+      "exitCode": 0,
+      "passed": true,
+      "durationMs": 34071
+    },
+    {
+      "label": "accessibility",
+      "exitCode": 0,
+      "passed": true,
+      "durationMs": 13560
+    }
+  ],
+  "finished": "2026-12-17T09:39:27.822Z",
+  "passed": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "T16",
+  "name": "服务端已保存但首次响应丢失，前端按提交编号找回帖子和评论，不生成副本",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:46.701Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 784
+}

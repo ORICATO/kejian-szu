@@ -1,0 +1,11 @@
+{
+  "id": "T01",
+  "name": "游客首页、公开详情和登录引导",
+  "browser": "Chrome",
+  "version": "159.0.8154.59",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:36:16.696Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 1661
+}

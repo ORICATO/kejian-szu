@@ -1,0 +1,51 @@
+{
+  "name": "msedge",
+  "browser": "Edge",
+  "version": "159.0.4402.55",
+  "device": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13600KF",
+    "ramGiB": 32,
+    "node": "v24.18.0"
+  },
+  "width": 768,
+  "height": 1024,
+  "reducedMotion": "no-preference",
+  "time": "2026-12-17T09:38:13.995Z",
+  "screens": [
+    "home",
+    "login",
+    "profile",
+    "following",
+    "compose",
+    "image",
+    "comments",
+    "messages",
+    "discover",
+    "search",
+    "register",
+    "admin"
+  ],
+  "englishScreens": [
+    "home",
+    "login",
+    "profile",
+    "following",
+    "compose",
+    "image",
+    "comments",
+    "messages",
+    "discover",
+    "search",
+    "register",
+    "admin"
+  ],
+  "outcome": "passed",
+  "coldMs": [
+    104,
+    114,
+    116
+  ],
+  "medianMs": 114
+}

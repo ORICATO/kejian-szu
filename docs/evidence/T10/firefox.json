@@ -1,0 +1,11 @@
+{
+  "id": "T10",
+  "name": "异常输入、断网保留草稿、并发编辑冲突、重复提交与图片外链",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:39.667Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 1173
+}

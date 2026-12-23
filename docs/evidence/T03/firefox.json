@@ -1,0 +1,11 @@
+{
+  "id": "T03",
+  "name": "双向关注、相册和时间流按关系更新",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:10.123Z",
+  "data": "图文样例与隔离测试图片",
+  "outcome": "passed",
+  "durationMs": 643
+}

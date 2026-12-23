@@ -1,0 +1,11 @@
+{
+  "id": "T01",
+  "name": "游客首页、公开详情和登录引导",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:53.629Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 2233
+}

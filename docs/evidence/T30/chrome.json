@@ -1,0 +1,11 @@
+{
+  "id": "T30",
+  "name": "首屏图文、缩略图、大图切换、活动招牌和相册跳转",
+  "browser": "Chrome",
+  "version": "159.0.8154.59",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:35:38.325Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 1279
+}

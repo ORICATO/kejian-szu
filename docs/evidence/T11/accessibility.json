@@ -1,0 +1,678 @@
+{
+  "browser": "159.0.8154.59",
+  "time": "2026-12-17T09:39:27.714Z",
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/home?tab=all",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 27,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/home?tab=all",
+      "user": null,
+      "language": "en-US",
+      "passRules": 27,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/login",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/login",
+      "user": null,
+      "language": "en-US",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/register",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/register",
+      "user": null,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/recover",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 23,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/recover",
+      "user": null,
+      "language": "en-US",
+      "passRules": 23,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/post/33",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/post/33",
+      "user": null,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/u/1",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 26,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/u/1",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 26,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/me/edit",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/me/edit",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/compose",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/compose",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/favorites",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/favorites",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/discover",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/discover",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/search?q=摄影",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/search?q=摄影",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/messages/1",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/messages/1",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/post/33",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/post/33",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/admin/users",
+      "user": 9,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "#/admin/users",
+      "user": 9,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/home?tab=all",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 27,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/home?tab=all",
+      "user": null,
+      "language": "en-US",
+      "passRules": 27,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/login",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/login",
+      "user": null,
+      "language": "en-US",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/register",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/register",
+      "user": null,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/recover",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 23,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/recover",
+      "user": null,
+      "language": "en-US",
+      "passRules": 23,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/post/33",
+      "user": null,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/post/33",
+      "user": null,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/u/1",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 26,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/u/1",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 26,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/me/edit",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/me/edit",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/compose",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/compose",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/favorites",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/favorites",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/discover",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/discover",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/search?q=摄影",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/search?q=摄影",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/messages/1",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/messages/1",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/post/33",
+      "user": 2,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/post/33",
+      "user": 2,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/admin/users",
+      "user": 9,
+      "language": "zh-CN",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "route": "#/admin/users",
+      "user": 9,
+      "language": "en-US",
+      "passRules": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    }
+  ]
+}

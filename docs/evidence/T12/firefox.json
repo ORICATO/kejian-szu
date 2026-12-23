@@ -1,0 +1,11 @@
+{
+  "id": "T12",
+  "name": "200 条追加数据下三批分页、详情返回后保留阅读位置、收起长文",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:47.717Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 2099
+}

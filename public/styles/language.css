@@ -1,0 +1,274 @@
+/* Language controls stay available at every width and inside modal dialogs. */
+.language-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-width: 62px;
+  min-height: 34px;
+  line-height: 1;
+  gap: 5px;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 20px;
+  color: var(--green);
+  border: 1px solid #cde5e0;
+  background: #f2faf7;
+}
+.language-toggle::after {
+  position: absolute;
+  content: '';
+  inset: -5px 0;
+}
+.language-toggle:hover {
+  background: #dff4ef;
+  border-color: #90cabb;
+}
+.modal-top h2 {
+  flex: 1;
+}
+.modal-top {
+  gap: 10px;
+}
+.header-inner {
+  gap: clamp(18px, 2vw, 32px);
+}
+.header-end {
+  gap: 15px;
+}
+:lang(en) .brand b {
+  letter-spacing: -0.5px;
+  font-size: 24px;
+}
+:lang(en) .banner h1 {
+  letter-spacing: -0.7px;
+}
+:lang(en) .top-nav {
+  gap: 22px;
+}
+:lang(en) .suggestions .section-head {
+  flex-wrap: wrap;
+  gap: 4px;
+}
+:lang(en) .suggestions .section-head h2 {
+  font-size: 16px;
+}
+:lang(en) .demo-choices {
+  grid-template-columns: 1fr;
+}
+:lang(en) .admin-row {
+  grid-template-columns: minmax(140px, 1fr) 100px 182px 220px;
+}
+:lang(en) .profile-top .actions {
+  flex-wrap: wrap;
+}
+:lang(en) .section-head a {
+  font-size: 13px;
+}
+:lang(en) .banner p {
+  letter-spacing: 0;
+}
+:lang(en) .admin-page .actions {
+  gap: 8px;
+}
+:lang(en) .admin-page .actions .btn {
+  padding-inline: 10px;
+}
+:lang(en) .card {
+  overflow-wrap: anywhere;
+}
+:lang(en) .profile-tabs {
+  gap: 18px;
+}
+:lang(en) .chat-head .name {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1150px) {
+  :lang(en) .header-inner {
+    gap: 16px;
+  }
+  :lang(en) .top-nav {
+    gap: 16px;
+  }
+  :lang(en) .top-nav a {
+    font-size: 15px;
+  }
+  :lang(en) .header-end {
+    gap: 10px;
+  }
+}
+@media (max-width: 1023px) {
+  .header-inner {
+    gap: 16px;
+  }
+  .header-end {
+    gap: 10px;
+  }
+  :lang(en) .global-search {
+    min-width: 110px;
+  }
+  :lang(en) .top-nav {
+    gap: 12px;
+  }
+  :lang(en) .btn.publish {
+    padding-inline: 10px;
+    font-size: 14px;
+  }
+  :lang(en) .brand b {
+    font-size: 21px;
+  }
+  :lang(en) .admin-row {
+    grid-template-columns: minmax(120px, 1fr) 88px 155px 190px;
+  }
+}
+@media (max-width: 767px) {
+  .header-inner,
+  :lang(en) .header-inner {
+    gap: 10px;
+  }
+  .language-toggle {
+    min-width: 56px;
+    font-size: 13px;
+    gap: 4px;
+  }
+  .header-end,
+  :lang(en) .header-end {
+    gap: 8px;
+  }
+  .global-search,
+  :lang(en) .global-search {
+    min-width: 0;
+  }
+  .global-search input {
+    font-size: 12px;
+  }
+  .header-end > a.btn.soft {
+    display: none;
+  }
+  :lang(en) .brand b {
+    font-size: 19px;
+  }
+  :lang(en) .banner h1 {
+    font-size: 23px;
+  }
+  :lang(en) .banner p {
+    font-size: 12px;
+  }
+  :lang(en) .post-actions {
+    gap: 4px;
+  }
+  :lang(en) .interaction {
+    font-size: 12px;
+    gap: 4px;
+    padding: 0;
+  }
+  :lang(en) .admin-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  :lang(en) .admin-row > time,
+  :lang(en) .admin-row .muted {
+    min-width: 0;
+    line-height: 1.3;
+  }
+  :lang(en) .admin-row .actions .btn {
+    font-size: 12px;
+    padding-inline: 9px;
+  }
+  :lang(en) .metrics {
+    gap: 10px;
+  }
+  :lang(en) .tabs .refresh {
+    font-size: 12px;
+  }
+  :lang(en) .tabs {
+    gap: 15px;
+  }
+  :lang(en) .profile-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 8px;
+  }
+  :lang(en) .profile-tabs button {
+    font-size: 13px;
+  }
+  :lang(en) .media-controls button {
+    font-size: 13px;
+  }
+  :lang(en) .post-head .follow {
+    font-size: 12px;
+  }
+  :lang(en) .chat-input .actions {
+    gap: 6px;
+  }
+  :lang(en) .login-link {
+    font-size: 14px;
+  }
+  :lang(en) .admin-row .badge {
+    font-size: 12px;
+  }
+}
+@media (max-width: 480px) {
+  .global-search input::placeholder {
+    color: transparent;
+  }
+  .global-search:focus-within {
+    position: absolute;
+    inset: 8px 14px;
+    z-index: 4;
+    width: auto;
+    max-width: none;
+    height: 42px;
+  }
+  .global-search:focus-within input::placeholder {
+    color: var(--muted);
+  }
+  .header-end {
+    margin-left: 0;
+  }
+  .global-search:not(:focus-within) {
+    margin-left: auto;
+    min-width: 36px;
+    max-width: 42px;
+    border: 0;
+    background: none;
+    padding: 0;
+  }
+  .global-search:not(:focus-within) input {
+    position: absolute;
+    pointer-events: none;
+    opacity: 0;
+    width: 0;
+  }
+  :lang(en) .tabs a {
+    font-size: 14px;
+  }
+  :lang(en) .post-actions .interaction {
+    min-width: 32px;
+    gap: 4px;
+  }
+  :lang(en) .post-actions .icon {
+    width: 17px;
+  }
+  :lang(en) .profile-top .actions {
+    gap: 6px;
+  }
+  :lang(en) .profile-top .btn {
+    padding-inline: 7px;
+  }
+  :lang(en) .profile-head .metrics {
+    font-size: 12px;
+  }
+  :lang(en) .media-controls {
+    gap: 8px;
+  }
+  :lang(en) .header-inner {
+    gap: 8px;
+  }
+  :lang(en) .header-end .btn {
+    font-size: 13px;
+  }
+  .demo-choices {
+    grid-template-columns: 1fr;
+  }
+}

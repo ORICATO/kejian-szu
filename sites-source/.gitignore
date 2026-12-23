@@ -1,0 +1,15 @@
+node_modules/
+dist/
+outputs/
+.wrangler/
+.sites-runtime/
+.test-results/
+*.log
+.env*
+.dev.vars*
+*.sqlite*
+data/
+coverage/
+*.tar.gz
+*.zip
+.DS_Store

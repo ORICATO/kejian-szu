@@ -1,0 +1,16 @@
+PASS chrome 1440 [ 379, 142, 137 ] median 142
+PASS chrome 1024 [ 138, 143, 126 ] median 138
+PASS chrome 768 [ 130, 118, 116 ] median 118
+PASS chrome 390 [ 119, 115, 109 ] median 115
+PASS chrome 360 [ 108, 109, 116 ] median 109
+PASS msedge 1440 [ 183, 258, 124 ] median 183
+PASS msedge 1024 [ 218, 125, 125 ] median 125
+PASS msedge 768 [ 104, 114, 116 ] median 114
+PASS msedge 390 [ 110, 106, 100 ] median 106
+PASS msedge 360 [ 131, 114, 121 ] median 121
+PASS firefox 1440 [ 278, 168, 196 ] median 196
+PASS firefox 1024 [ 157, 167, 165 ] median 165
+PASS firefox 768 [ 195, 169, 153 ] median 169
+PASS firefox 390 [ 158, 142, 140 ] median 142
+PASS firefox 360 [ 144, 137, 139 ] median 139
+Matrix 15/15

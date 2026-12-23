@@ -1,0 +1,11 @@
+{
+  "id": "T08",
+  "name": "话题、正文、昵称搜索，浏览和兴趣改变推荐",
+  "browser": "Chrome",
+  "version": "159.0.8154.59",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:36:05.548Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 713
+}

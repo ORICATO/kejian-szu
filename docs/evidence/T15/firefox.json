@@ -1,0 +1,11 @@
+{
+  "id": "T15",
+  "name": "草稿取消离开后仍可继续编辑和提交，跨标签页切换用户不能代发",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:52.558Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 828
+}

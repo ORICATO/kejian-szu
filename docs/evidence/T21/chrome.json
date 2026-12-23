@@ -1,0 +1,11 @@
+{
+  "id": "T21",
+  "name": "个人页取消收藏后原位清除，空列表正确提示",
+  "browser": "Chrome",
+  "version": "159.0.8154.59",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:36:08.454Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 328
+}

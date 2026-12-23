@@ -1,0 +1,11 @@
+{
+  "id": "T25",
+  "name": "切换保留发布草稿、图片、语言无关的标签值和用户原文",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:06.907Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 986
+}

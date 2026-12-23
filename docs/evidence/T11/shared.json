@@ -1,0 +1,26 @@
+{
+  "time": "2026-12-17T09:38:40.892Z",
+  "browsers": [
+    {
+      "name": "chrome",
+      "version": "159.0.8154.59",
+      "id": 1
+    },
+    {
+      "name": "msedge",
+      "version": "159.0.4402.55",
+      "id": 2
+    },
+    {
+      "name": "firefox",
+      "version": "162.0"
+    }
+  ],
+  "checks": [
+    "Chrome 发好友动态，Edge 能点赞，Chrome 获得计数，Firefox 游客访问同一链接被拒",
+    "取关后，Edge 停留在旧详情页，无需手动刷新即移除内容",
+    "后台保持 16.2 秒无轮询，回前台立即获取 1 条可见新内容提示"
+  ],
+  "outcome": "passed",
+  "visibility": "主动切换可见性事件（浏览器未隐藏后台标签页）"
+}

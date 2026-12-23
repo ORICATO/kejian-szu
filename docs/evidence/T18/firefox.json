@@ -1,0 +1,11 @@
+{
+  "id": "T18",
+  "name": "同时删除同一条动态不会留下失效确认框",
+  "browser": "Firefox",
+  "version": "162.0",
+  "viewport": "1440×900",
+  "time": "2026-12-17T09:37:44.239Z",
+  "data": "正式图文种子",
+  "outcome": "passed",
+  "durationMs": 715
+}
